@@ -1,7 +1,7 @@
-# Inherit mobile mini common Lineage stuff
-$(call inherit-product, vendor/lineage/config/common_mobile_mini.mk)
+# Inherit mobile mini common Feather stuff
+$(call inherit-product, vendor/feather/config/common_mobile_mini.mk)
 
-# Inherit tablet common Lineage stuff
-$(call inherit-product, vendor/lineage/config/tablet.mk)
+# Inherit tablet common Feather stuff
+$(call inherit-product, vendor/feather/config/tablet.mk)
 
-$(call inherit-product, vendor/lineage/config/telephony.mk)
+$(call inherit-product, vendor/feather/config/telephony.mk)
